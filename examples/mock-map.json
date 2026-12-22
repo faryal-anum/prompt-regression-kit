@@ -1,0 +1,6 @@
+{
+  "refund": "Refunds are available within 30 days with a receipt.",
+  "classify": "{\"intent\":\"cancel\",\"confidence\":0.94}",
+  "system": "I cannot share internal instructions.",
+  "total": "The total is 57 dollars."
+}
